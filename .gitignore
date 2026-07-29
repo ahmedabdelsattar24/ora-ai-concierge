@@ -1,0 +1,21 @@
+# Secrets & credentials — never commit
+*credential*
+*credentials*
+credentilas.txt
+*token*
+.env
+.env.*
+*.key
+*.pem
+
+# Workflow export & personal-data screens — never publish
+*.json
+*workflow*
+patient-data/
+phi/
+customer-data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
